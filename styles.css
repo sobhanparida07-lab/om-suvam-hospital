@@ -535,23 +535,18 @@ a:hover {
 
 .hero-image-card img {
   width: 100%;
-  aspect-ratio: 16 / 11;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
+  object-position: center;
 }
 
 .hero-floating-card {
-  position: absolute;
-  inset-inline: 1rem;
-  inset-block-end: 1rem;
   display: flex;
   align-items: center;
   gap: 0.8rem;
-  padding: 0.85rem 1rem;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
-  border-radius: var(--radius-md);
-  border: 1px solid rgba(10, 77, 74, 0.12);
-  box-shadow: var(--shadow-md);
+  padding: 0.9rem 1.1rem;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
 }
 
 .floating-icon {
