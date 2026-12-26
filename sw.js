@@ -1,4 +1,4 @@
-const CACHE_NAME = 'om-suvam-v3';
+const CACHE_NAME = 'om-suvam-v4';
 const APP_SHELL = [
   './',
   './index.html',
