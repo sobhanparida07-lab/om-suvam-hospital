@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sobhanparida07-lab.github.io/om-suvam-hospital/sitemap.xml
