@@ -1,0 +1,17 @@
+{
+  "name": "Om Suvam Hospital — Cuttack",
+  "short_name": "Om Suvam",
+  "description": "Multispecialty surgical hospital in Cuttack, Odisha offering affordable Orthopedics, Brain Surgery, Heart Surgery & Transplants, Plastic Surgery, Skin Care, BSKY, Ayushman Bharat & Private Insurance.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F9F8",
+  "theme_color": "#0A4D4A",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Om Suvam Hospital logo">
+  <rect width="128" height="128" rx="28" fill="#0A4D4A"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#8BD3C7" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M54 34h20v20h20v20H74v20H54V74H34V54h20V34Z" fill="#FFFFFF"/>
+  <path d="M64 46a18 18 0 0 0 0 36" fill="none" stroke="#0D9488" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="6" fill="#D97706"/>
+</svg>

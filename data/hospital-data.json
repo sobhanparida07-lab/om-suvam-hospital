@@ -1,0 +1,167 @@
+{
+  "hospital": {
+    "name": "Om Suvam Hospital",
+    "legalEntity": "A Unit of Hymn Hospital Pvt. Ltd.",
+    "tagline": "Advanced Surgical & Multispecialty Care, Made Affordable for Every Family.",
+    "beds": 60,
+    "specialistsCount": "19+",
+    "address": {
+      "street": "Ranihat Canal Road, LIC Colony, P.O. College Square",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "postalCode": "753003",
+      "country": "India"
+    },
+    "phones": [
+      { "label": "Primary Helpdesk", "display": "+91 99370 37485", "tel": "+919937037485" },
+      { "label": "Alternate & Emergency", "display": "+91 94374 95364", "tel": "+919437495364" }
+    ],
+    "email": "info@omsuvamhospital.com",
+    "legacyWebsite": "http://www.omsuvamhospital.com",
+    "hours": "24/7 Emergency & Trauma Care · OPD Mon–Sat, 9:00 AM – 8:00 PM"
+  },
+  "schemes": [
+    {
+      "id": "bsky",
+      "name": "BSKY Card",
+      "fullName": "Biju Swasthya Kalyan Yojana",
+      "badge": "Govt. of Odisha",
+      "summary": "Cashless surgical and inpatient care for eligible families across Odisha with dedicated BSKY helpdesk support."
+    },
+    {
+      "id": "ayushman",
+      "name": "Ayushman Bharat",
+      "fullName": "PM-JAY Health Card",
+      "badge": "Govt. of India",
+      "summary": "Paperless verification and covered treatment for secondary and tertiary surgical procedures under PM-JAY."
+    },
+    {
+      "id": "insurance",
+      "name": "Private Insurance & TPA",
+      "fullName": "Cashless & Reimbursement",
+      "badge": "Major Insurers",
+      "summary": "Dedicated insurance desk assisting with pre-authorization, cashless admission, and claim documentation."
+    }
+  ],
+  "departments": [
+    {
+      "id": "orthopedics",
+      "name": "Orthopedics & Trauma",
+      "short": "Joint replacement, complex fracture fixation, spine surgery & sports injury.",
+      "category": "surgical",
+      "procedures": ["Total Knee & Hip Replacement", "Advanced Fracture Fixation", "Spine & Cervical Surgery", "Arthroscopy & Trauma Care"],
+      "icon": "bone",
+      "featured": true
+    },
+    {
+      "id": "neurosurgery",
+      "name": "Brain & Neurosurgery",
+      "short": "Precision neurological procedures for brain, cranial trauma, and spine conditions.",
+      "category": "surgical",
+      "procedures": ["Brain & Cranial Surgery", "Head Injury Management", "Minimally Invasive Spine Care", "Neuro-Trauma Critical Care"],
+      "icon": "brain",
+      "featured": true
+    },
+    {
+      "id": "cardiac",
+      "name": "Heart Surgery & Transplants",
+      "short": "Comprehensive cardiac surgery, critical heart care, and transplant evaluation.",
+      "category": "surgical",
+      "procedures": ["Cardiac & Bypass Surgery", "Valve Repair & Replacement", "Heart Transplant Program", "Post-Cardiac ICU Recovery"],
+      "icon": "heart",
+      "featured": true
+    },
+    {
+      "id": "plastic",
+      "name": "Plastic & Microvascular Surgery",
+      "short": "Reconstructive, burn, hand, and cosmetic surgical precision.",
+      "category": "surgical",
+      "procedures": ["Reconstructive Surgery", "Microvascular Repair", "Burn & Scar Revision", "Cosmetic & Hand Surgery"],
+      "icon": "sparkle",
+      "featured": true
+    },
+    {
+      "id": "skin",
+      "name": "Skin & Dermatologic Surgery",
+      "short": "Clinical dermatology and minor-to-advanced skin surgical treatments.",
+      "category": "specialty",
+      "procedures": ["Skin Lesion & Cyst Excision", "Grafting & Wound Care", "Scar & Pigment Procedures", "Clinical Dermatology Consults"],
+      "icon": "shield",
+      "featured": false
+    },
+    {
+      "id": "general",
+      "name": "General & Laparoscopic Surgery",
+      "short": "Minimally invasive abdominal, hernia, gallbladder, and specialty surgeries.",
+      "category": "surgical",
+      "procedures": ["Laparoscopic Cholecystectomy", "Hernia & Appendix Surgery", "Cancer / Onco Surgeries", "Emergency Surgical Care"],
+      "icon": "scalpel",
+      "featured": false
+    },
+    {
+      "id": "urology",
+      "name": "Urology & Renal Care",
+      "short": "Endoscopic stone removal, prostate care, and urinary tract surgery.",
+      "category": "specialty",
+      "procedures": ["Kidney Stone Management", "Prostate & Bladder Care", "Endoscopic Procedures", "Urological Consultations"],
+      "icon": "drop",
+      "featured": false
+    },
+    {
+      "id": "ent-dental",
+      "name": "ENT & Maxillofacial",
+      "short": "Ear, nose, throat, and facial-dental surgical expertise under one roof.",
+      "category": "specialty",
+      "procedures": ["Sinus & ENT Microsurgery", "Facial Trauma Reconstruction", "Dental & Oral Surgery", "Pulmonary & Airway Support"],
+      "icon": "stethoscope",
+      "featured": false
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Satya Prasanna Nayak",
+      "department": "Orthopedics & Trauma",
+      "role": "Consultant Orthopedic Surgeon",
+      "availability": "Mon – Sat · By Appointment",
+      "verified": true
+    },
+    {
+      "name": "Visiting Neuro & Spine Faculty",
+      "department": "Brain & Neurosurgery",
+      "role": "Senior Neurosurgeon Panel",
+      "availability": "Daily · OPD & Emergency On-Call",
+      "verified": false
+    },
+    {
+      "name": "Cardiac Surgery & Transplant Team",
+      "department": "Heart Surgery & Transplants",
+      "role": "Cardiothoracic Specialists",
+      "availability": "Mon – Sat · Scheduled Evaluation",
+      "verified": false
+    },
+    {
+      "name": "Plastic & Reconstructive Panel",
+      "department": "Plastic & Microvascular Surgery",
+      "role": "Microvascular & Skin Surgeons",
+      "availability": "Mon – Sat · By Appointment",
+      "verified": false
+    }
+  ],
+  "appRoadmap": [
+    {
+      "phase": "Phase 1 · Live Now",
+      "title": "Modern App-Ready Website",
+      "detail": "Fast mobile-first web platform with structured JSON data layer, PWA installability, appointment requests, and scheme eligibility guide."
+    },
+    {
+      "phase": "Phase 2 · Backend API",
+      "title": "Doctor Schedules & Digital Records",
+      "detail": "Plug the same data contracts into live slot booking, SMS/WhatsApp reminders, and digital lab/discharge summaries."
+    },
+    {
+      "phase": "Phase 3 · Patient App",
+      "title": "iOS & Android Companion App",
+      "detail": "One-tap BSKY/Ayushman pre-check, bed status, family health vault, and direct emergency ambulance dispatch."
+    }
+  ]
+}
